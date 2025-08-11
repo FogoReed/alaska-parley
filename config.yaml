@@ -1,0 +1,8 @@
+history_size: 100
+ollama_model: mistral:7b
+ollama_url: http://localhost:11434/api/generate
+temperature: 0.7   # 0.0-1.0 (чем выше, тем креативнее)
+allowed_chats:
+  -   # ID групового чата
+allowed_users:
+  - 6615056919      # User ID для приватного чата
